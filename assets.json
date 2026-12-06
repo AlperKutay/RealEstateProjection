@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-12-06",
     "note": "Yearly returns and current USD prices (use_months=False rows from cached_returns.csv). Refresh by running: python stock_market_helper.py --asset <SYMBOL> on the backend, then re-export."
   },
   "supported_assets": [
@@ -15,36 +15,36 @@
   ],
   "data": {
     "XAUUSD": {
-      "average_growth": 11.95,
-      "current_price": 3668.5
+      "average_growth": 12.05,
+      "current_price": 3783.3
     },
     "XAGUSD": {
-      "average_growth": 14.13,
-      "current_price": 43.7
+      "average_growth": 14.26,
+      "current_price": 46.12
     },
     "BTC": {
-      "average_growth": 173.58,
-      "current_price": 59853.03
+      "average_growth": 172.26,
+      "current_price": 45975.32
     },
     "ETH": {
-      "average_growth": 88.59,
-      "current_price": 1656.91
+      "average_growth": 87.71,
+      "current_price": 1424.55
     },
     "NASDAQ": {
       "average_growth": 14.05,
-      "current_price": 24129.5
+      "current_price": 24186.78
     },
     "S&P": {
       "average_growth": 9.45,
-      "current_price": 7297.49
+      "current_price": 7297.07
     },
     "XU100": {
-      "average_growth": 7.38,
-      "current_price": 216.19
+      "average_growth": 7.34,
+      "current_price": 214.23
     },
     "XU30": {
-      "average_growth": 7.29,
-      "current_price": 271.08
+      "average_growth": 7.26,
+      "current_price": 269.1
     }
   }
 }
